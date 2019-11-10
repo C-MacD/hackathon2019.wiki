@@ -1,0 +1,6 @@
+Things are broken.  That's the status.
+
+The [master](https://github.com/C-MacD/hackathon2019/tree/master) branch has the default Python with Flash app with a few changes. 
+The [new-stuff](https://github.com/C-MacD/hackathon2019/tree/New-stuff) branch has the basic Python with Django app.
+The [TruDucky](https://github.com/C-MacD/hackathon2019/tree/TruDucky) branch has a working python file that deploys locally but not in the cloud.  Also at some point I combined it with all the files from the default Django app.
+The [even-newer-stuff](https://github.com/C-MacD/hackathon2019/tree/even-newer-stuff) branch has an exact copy of code that deploys to the cloud except it doesn't deploy to the cloud.
