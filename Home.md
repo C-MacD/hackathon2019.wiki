@@ -1,4 +1,4 @@
-Welcome to the hackathon2019 wiki!
+Welcome to the hackathon2019 wiki!  You can check out the final project here: https://rubberducky.mybluemix.net/
 
 Things are mostly broken, but working where it counts.  That's the status.
 
